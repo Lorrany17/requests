@@ -1,0 +1,328 @@
+{
+  "resumo": {
+    "arquivos_analisados": 19,
+    "total_funcoes_e_metodos": 256,
+    "total_classes": 46
+  },
+  "top_15_cc": [
+    {
+      "arquivo": "src/requests/auth.py",
+      "unidade": "HTTPDigestAuth.build_digest_header",
+      "cc": 23
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "unidade": "RequestEncodingMixin._encode_files",
+      "cc": 21
+    },
+    {
+      "arquivo": "src/requests/adapters.py",
+      "unidade": "HTTPAdapter.send",
+      "cc": 20
+    },
+    {
+      "arquivo": "src/requests/utils.py",
+      "unidade": "should_bypass_proxies",
+      "cc": 20
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "unidade": "PreparedRequest.prepare_body",
+      "cc": 19
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "unidade": "PreparedRequest.prepare_url",
+      "cc": 18
+    },
+    {
+      "arquivo": "src/requests/utils.py",
+      "unidade": "super_len",
+      "cc": 16
+    },
+    {
+      "arquivo": "src/requests/utils.py",
+      "unidade": "get_netrc_auth",
+      "cc": 16
+    },
+    {
+      "arquivo": "src/requests/sessions.py",
+      "unidade": "SessionRedirectMixin.resolve_redirects",
+      "cc": 15
+    },
+    {
+      "arquivo": "src/requests/adapters.py",
+      "unidade": "HTTPAdapter.cert_verify",
+      "cc": 14
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "unidade": "Response.iter_content",
+      "cc": 14
+    },
+    {
+      "arquivo": "src/requests/sessions.py",
+      "unidade": "Session.send",
+      "cc": 12
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "unidade": "RequestEncodingMixin._encode_params",
+      "cc": 11
+    },
+    {
+      "arquivo": "src/requests/utils.py",
+      "unidade": "guess_json_utf",
+      "cc": 11
+    },
+    {
+      "arquivo": "src/requests/__init__.py",
+      "unidade": "check_compatibility",
+      "cc": 10
+    }
+  ],
+  "top_15_cbo": [
+    {
+      "arquivo": "src/requests/adapters.py",
+      "classe": "HTTPAdapter",
+      "cbo": 49,
+      "lcom": 0.583,
+      "total_metodos_sem_init": 14,
+      "metodos_com_atributos": 9
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "classe": "Response",
+      "cbo": 37,
+      "lcom": 0.836,
+      "total_metodos_sem_init": 25,
+      "metodos_com_atributos": 19
+    },
+    {
+      "arquivo": "src/requests/sessions.py",
+      "classe": "Session",
+      "cbo": 37,
+      "lcom": 0.775,
+      "total_metodos_sem_init": 18,
+      "metodos_com_atributos": 16
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "classe": "PreparedRequest",
+      "cbo": 30,
+      "lcom": 0.636,
+      "total_metodos_sem_init": 12,
+      "metodos_com_atributos": 11
+    },
+    {
+      "arquivo": "src/requests/sessions.py",
+      "classe": "SessionRedirectMixin",
+      "cbo": 27,
+      "lcom": 0.667,
+      "total_metodos_sem_init": 7,
+      "metodos_com_atributos": 3
+    },
+    {
+      "arquivo": "src/requests/auth.py",
+      "classe": "HTTPDigestAuth",
+      "cbo": 24,
+      "lcom": 0.267,
+      "total_metodos_sem_init": 7,
+      "metodos_com_atributos": 6
+    },
+    {
+      "arquivo": "src/requests/cookies.py",
+      "classe": "RequestsCookieJar",
+      "cbo": 19,
+      "lcom": 0.955,
+      "total_metodos_sem_init": 25,
+      "metodos_com_atributos": 12
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "classe": "RequestEncodingMixin",
+      "cbo": 12,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 7,
+      "metodos_com_atributos": 1
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "classe": "Request",
+      "cbo": 8,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 2,
+      "metodos_com_atributos": 2
+    },
+    {
+      "arquivo": "src/requests/structures.py",
+      "classe": "CaseInsensitiveDict",
+      "cbo": 8,
+      "lcom": 0.417,
+      "total_metodos_sem_init": 9,
+      "metodos_com_atributos": 9
+    },
+    {
+      "arquivo": "src/requests/exceptions.py",
+      "classe": "RequestException",
+      "cbo": 7,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 0,
+      "metodos_com_atributos": 0
+    },
+    {
+      "arquivo": "src/requests/adapters.py",
+      "classe": "BaseAdapter",
+      "cbo": 4,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 2,
+      "metodos_com_atributos": 0
+    },
+    {
+      "arquivo": "src/requests/auth.py",
+      "classe": "HTTPBasicAuth",
+      "cbo": 4,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 3,
+      "metodos_com_atributos": 2
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "classe": "RequestHooksMixin",
+      "cbo": 4,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 2,
+      "metodos_com_atributos": 2
+    },
+    {
+      "arquivo": "src/requests/auth.py",
+      "classe": "HTTPProxyAuth",
+      "cbo": 3,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 1,
+      "metodos_com_atributos": 1
+    }
+  ],
+  "top_15_lcom": [
+    {
+      "arquivo": "src/requests/cookies.py",
+      "classe": "RequestsCookieJar",
+      "cbo": 19,
+      "lcom": 0.955,
+      "total_metodos_sem_init": 25,
+      "metodos_com_atributos": 12
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "classe": "Response",
+      "cbo": 37,
+      "lcom": 0.836,
+      "total_metodos_sem_init": 25,
+      "metodos_com_atributos": 19
+    },
+    {
+      "arquivo": "src/requests/cookies.py",
+      "classe": "MockRequest",
+      "cbo": 3,
+      "lcom": 0.782,
+      "total_metodos_sem_init": 13,
+      "metodos_com_atributos": 11
+    },
+    {
+      "arquivo": "src/requests/sessions.py",
+      "classe": "Session",
+      "cbo": 37,
+      "lcom": 0.775,
+      "total_metodos_sem_init": 18,
+      "metodos_com_atributos": 16
+    },
+    {
+      "arquivo": "src/requests/sessions.py",
+      "classe": "SessionRedirectMixin",
+      "cbo": 27,
+      "lcom": 0.667,
+      "total_metodos_sem_init": 7,
+      "metodos_com_atributos": 3
+    },
+    {
+      "arquivo": "src/requests/models.py",
+      "classe": "PreparedRequest",
+      "cbo": 30,
+      "lcom": 0.636,
+      "total_metodos_sem_init": 12,
+      "metodos_com_atributos": 11
+    },
+    {
+      "arquivo": "src/requests/adapters.py",
+      "classe": "HTTPAdapter",
+      "cbo": 49,
+      "lcom": 0.583,
+      "total_metodos_sem_init": 14,
+      "metodos_com_atributos": 9
+    },
+    {
+      "arquivo": "src/requests/structures.py",
+      "classe": "LookupDict",
+      "cbo": 2,
+      "lcom": 0.5,
+      "total_metodos_sem_init": 6,
+      "metodos_com_atributos": 4
+    },
+    {
+      "arquivo": "src/requests/structures.py",
+      "classe": "CaseInsensitiveDict",
+      "cbo": 8,
+      "lcom": 0.417,
+      "total_metodos_sem_init": 9,
+      "metodos_com_atributos": 9
+    },
+    {
+      "arquivo": "src/requests/auth.py",
+      "classe": "HTTPDigestAuth",
+      "cbo": 24,
+      "lcom": 0.267,
+      "total_metodos_sem_init": 7,
+      "metodos_com_atributos": 6
+    },
+    {
+      "arquivo": "src/requests/_types.py",
+      "classe": "SupportsRead",
+      "cbo": 0,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 1,
+      "metodos_com_atributos": 0
+    },
+    {
+      "arquivo": "src/requests/_types.py",
+      "classe": "SupportsItems",
+      "cbo": 1,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 1,
+      "metodos_com_atributos": 0
+    },
+    {
+      "arquivo": "src/requests/adapters.py",
+      "classe": "BaseAdapter",
+      "cbo": 4,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 2,
+      "metodos_com_atributos": 0
+    },
+    {
+      "arquivo": "src/requests/auth.py",
+      "classe": "AuthBase",
+      "cbo": 2,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 1,
+      "metodos_com_atributos": 0
+    },
+    {
+      "arquivo": "src/requests/auth.py",
+      "classe": "HTTPBasicAuth",
+      "cbo": 4,
+      "lcom": 0.0,
+      "total_metodos_sem_init": 3,
+      "metodos_com_atributos": 2
+    }
+  ]
+}
